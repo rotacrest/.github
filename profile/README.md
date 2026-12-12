@@ -2,7 +2,7 @@
   <a href="https://rotacrest.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./logo-dark.svg">
-      <img src="./logo-light.svg" alt="Rotacrest" width="320">
+      <img src="./rotacrest-lockup-horizontal-reversed.png" alt="Rotacrest" width="320">
     </picture>
   </a>
 </p>
